@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "468294780709",
+    "project_id": "turismoapp-628e9",
+    "storage_bucket": "turismoapp-628e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468294780709:android:04a0db5c67ac751688fccc",
+        "android_client_info": {
+          "package_name": "com.example.dogni_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhEgyM292-zu-ySNy8PepiigRZdLtIfek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468294780709:android:9d4c37d9e5e4ad7488fccc",
+        "android_client_info": {
+          "package_name": "com.example.turismo_notificaciones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhEgyM292-zu-ySNy8PepiigRZdLtIfek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
